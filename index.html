@@ -518,7 +518,7 @@
           </div>
           <div class="brand-titles">
             <h1 id="header-app-title">TOROS ACADEMY <span>PRO</span></h1>
-            <p id="header-app-subtitle">Academia de Flag Football Toros de Tequisquiapan</p>
+            <p id="header-app-subtitle">Academia de Flag Football Toros de Tequisquiapan • v2.2</p>
           </div>
           <button type="button" id="upload-logo-btn" onclick="triggerLogoUpload()" class="btn btn-secondary btn-sm">
             Cargar Logo Original
@@ -1911,7 +1911,7 @@
         openModal(`
           <div style="display:flex;flex-direction:column;gap:12px;">
             <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border-color);padding-bottom:10px;">
-              <h3 class="section-title" style="font-size:20px;">${p ? 'Editar Jugador ' + escapeHTML(p.id) : 'Nuevo Jugador'}</h3>
+              <h3 class="section-title" style="font-size:20px;">${p ? 'Editar Jugador ' + escapeHTML(p.id) : 'Nuevo Jugador'} <span style="font-size:11px;color:var(--toro-accent);vertical-align:middle;">v2.2</span></h3>
               <button type="button" class="btn btn-secondary btn-sm" onclick="closeModal()">✕</button>
             </div>
             <form onsubmit="savePlayer(event, '${p ? p.id : ''}')" style="display:flex;flex-direction:column;gap:10px;">
